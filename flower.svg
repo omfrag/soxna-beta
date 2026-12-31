@@ -1,0 +1,8 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 24C8 14 18 2 24 2s16 12 0 22" fill="#ff987f"/>
+<path d="M24 24C29 6 44 11 45 18s-6 15-21 6" fill="#f77175"/>
+<path d="M24 24C43 23 42 38 36 42s-17 0-12-18" fill="#ec5264"/>
+<path d="M24 24C29 42 18 46 12 42S5 22 24 24" fill="#ff867d"/>
+<path d="M24 24C9 33 1 25 3 18s16-12 21 6" fill="#ffb397"/>
+<circle cx="24" cy="24" r="4.4" fill="#fff6dc"/>
+</svg>
